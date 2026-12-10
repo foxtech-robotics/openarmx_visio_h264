@@ -160,3 +160,4 @@ This package is part of the OpenArmX robot platform ecosystem, developed specifi
 | 📱 Phone / WhatsApp | +86 186 9812 6104 |
 | 📍 Address | No.1 Plant, HIGHLAND Industrial Park, No.35 Cai Zhi Road, Xuefu Industrial Zone, Xiqing District, Tianjin,China. |
 | 👤 Contact Person | Anni Zhang |
+| 🛒 Get it | [Buy Now](https://store.foxtech.com/agility-a2-vr-teleoperation-dual-arm-robot-system-embodied-ai-vla-based-learning/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) ・ [Learn More](https://www.foxtechrobotics.com/agility-a2-vr-teleoperation-kit-dual-arm-robot-for-embodied-ai-vla-learning.html?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) |
